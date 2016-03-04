@@ -2,7 +2,7 @@ Welcome to the The-Agile-Screenwriter wiki!
 
 Why the agile screenwriter?
 
-There is a development process in software known as agile and it emphasises always getting to a Minimum Working Product (MVP) as early as possible? Get it working first then improve it with every iteration. 
+There is a development process in software known as agile and it emphasises always getting to a Minimum Working Product (MVP) as early as possible. Get it working first then improve it with every iteration. 
 
 Agile development also emphasises breaking the process down into the smallest features possible. Scheduling them doing them one at a time.
 
